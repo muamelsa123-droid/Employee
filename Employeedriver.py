@@ -2,8 +2,6 @@
 #
 # Name: Muamel Al-Ebadi
 # Course: COSC 2110 Computer Languages: Python
-# Assignment: Employeedriver.py
-# Due Date: 03/06/2025
 # Description:
 # This program uses the employee class to add employee to dat file
 #
