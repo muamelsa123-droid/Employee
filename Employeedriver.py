@@ -1,7 +1,6 @@
 #****************************************************************************************************
 #
 # Name: Muamel Al-Ebadi
-# Course: COSC 2110 Computer Languages: Python
 # Description:
 # This program uses the employee class to add employee to dat file
 #
