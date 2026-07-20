@@ -1,9 +1,6 @@
 #****************************************************************************************************
 #
 # Name: Muamel Al-Ebadi
-# Course: COSC 2110 Computer Languages: Python
-# Assignment: Employee.py
-# Due Date: 03/06/2025
 # Description:
 # This program is the employee class, it takes name, id_name, department and title of each employee
 #
