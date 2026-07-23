@@ -6,8 +6,13 @@ Extract data from the data file and create a set of information for each employe
 Delete employees
 Adds employess
 Search function
-Update Function
+Update function
 
 #Techologies
 Python
-Data 
+I/O file
+Class function
+
+#Future Improvement
+Display the salary for each worker
+Add different ways to display the list of employee like alphabetically
